@@ -29,3 +29,58 @@ git clone --branch field_engine_support https://github.com/kisel/trex-core.git /
 Download latest release from [https://github.com/kisel/trex-stateless-gui/releases](https://github.com/kisel/trex-stateless-gui/releases)
 
 You can use Mac/Windows installer (dmg/exe files)
+
+### Packet editor
+You can find embedded packet editor in a build/edit stream dialogs
+![packet editor standalone app screenshot](https://raw.githubusercontent.com/kisel/trex-packet-editor-gui/master/docs/trex-packet-editor-main-dlg.png)
+
+### Appending new layer
+You can select available(suggested) layers, or type any layer you want to produce a malformed structure.
+Click on a append field and start typing - autocompletion will show all available variants without restrictions.
+![append-new-layer](https://cloud.githubusercontent.com/assets/891863/20344639/2419dc76-ac26-11e6-90c1-0b0f8f90074f.png)
+
+### Moving and deleting layers
+Packet editor is flexible and uses [Scapy](https://github.com/secdev/scapy) to build packets. It allows to create malformed packets, and shows a warning(red label on a layer name).
+You can move and remove any layer(except Ether) by the right-click on the layer title
+![incorrect-layer-structure-and-menu](https://cloud.githubusercontent.com/assets/891863/20344994/bb302b5a-ac27-11e6-8f5d-9c93ef8d2b7e.png)
+
+### Menu and Toolbar
+You can use menu, hotkeys and the toolbar to use the following features:
+- create a new packet
+- create a new packet from the template
+- undo & redo
+- import a first packet of the PCAP file
+- Export packet to PCAP file or save current packet model to a JSON file
+![menu-and-toolpbar](https://cloud.githubusercontent.com/assets/891863/20345211/ac1e1658-ac28-11e6-8043-5d336ac48073.png)
+
+Menu is not available in the embeded mode
+
+### Payload generator
+Payload generator can append Random or template bytes to any layer
+You have following options:
+
+![payload-generator-options](https://cloud.githubusercontent.com/assets/891863/20345593/7477127a-ac2a-11e6-985d-b394d407a705.png)
+
+Use template-code and specify the target size of a payload of a whole packet you want. Template code is a hex string. Example: "DE AD BE EF F0 0D" (6 bytes will be repeated to fill the target size. all whitespaces are ignored).
+![payload-generator-code](https://cloud.githubusercontent.com/assets/891863/20345405/945fbf0c-ac29-11e6-86c7-125906da90f1.png)
+
+You can upload a binary file as a payload
+![payload-generator-file](https://cloud.githubusercontent.com/assets/891863/20345525/1ce3bfa4-ac2a-11e6-9220-3eccc83a1010.png)
+
+Use "random ascii/bytes" option to generate random payloads of printable characters or any bytes.
+![payload-generator-bytes-packet-size](https://cloud.githubusercontent.com/assets/891863/20345481/f640c8ba-ac29-11e6-9b93-94f38fdfced2.png)
+
+
+### Field engine
+Some fields can have Field Engine instructions. To enable them, you can right-click on a field value and select "Enable Field Engine". For example, you can enable them on IP.ttl field
+
+![enable-field-engine](https://cloud.githubusercontent.com/assets/891863/20344678/4292055c-ac26-11e6-9093-d63a8af7c205.png)
+
+![disable-field-engine](https://cloud.githubusercontent.com/assets/891863/20344691/4ce6e59a-ac26-11e6-9695-a96d923205e8.png)
+
+Once Field Engine instruction is added, you can see auto-generated read-only script. We're currently working on providing users with an ability to create custom instructions.
+![Field engine instructions](https://cloud.githubusercontent.com/assets/2825175/20266525/04ae3cde-aaa9-11e6-8d43-487296b7a0d7.png)
+
+### Custom Field Engine python instructions
+not supported yet, under development
+
