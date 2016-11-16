@@ -15,9 +15,11 @@
 
 ## Scapy server
 * Connect to trex VM via ssh: `ssh -p 3022 trex@127.0.0.1`
-* `cd /home/trex/`
-* Install git `sudo yum install -y git`
-* Get latest version of a Scapy Service: `git clone --branch field_engine_support git@github.com:kisel/trex-core.git`
+* Get latest version of a Scapy Service:
+```
+sudo yum install -y git
+git clone --branch field_engine_support https://github.com/kisel/trex-core.git /home/trex/trex-core
+```
 * Run scapy server:
 ```
 (cd /home/trex/trex-core/scripts/automation/trex_control_plane/stl/services/scapy_server && python scapy_zmq_server.py -v )
@@ -25,3 +27,5 @@
 
 ## Trex Stateless GUI
 Download latest release from [https://github.com/kisel/trex-stateless-gui/releases](https://github.com/kisel/trex-stateless-gui/releases)
+
+You can use Mac/Windows installer (dmg/exe files)
