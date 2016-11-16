@@ -70,6 +70,14 @@ You can upload a binary file as a payload
 Use "random ascii/bytes" option to generate random payloads of printable characters or any bytes.
 ![payload-generator-bytes-packet-size](https://cloud.githubusercontent.com/assets/891863/20345481/f640c8ba-ac29-11e6-9b93-94f38fdfced2.png)
 
+### Binary viewer
+At any time you can see the binary representation of a network packet you've created.
+Click on a field to highlight corresponding packet bytes in a binary viewer
+
+![binary-viewer-mac](https://cloud.githubusercontent.com/assets/891863/20345848/97368920-ac2b-11e6-9cc2-dd43cbf525cb.png)
+
+![binary-viewer-text-payload](https://cloud.githubusercontent.com/assets/891863/20345855/9f3d04be-ac2b-11e6-953e-68052ed6e44d.png)
+
 
 ### Field engine
 Some fields can have Field Engine instructions. To enable them, you can right-click on a field value and select "Enable Field Engine". For example, you can enable them on IP.ttl field
