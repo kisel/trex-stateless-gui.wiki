@@ -80,15 +80,28 @@ Click on a field to highlight corresponding packet bytes in a binary viewer
 
 
 ### Field engine
-Some fields can have Field Engine instructions. To enable them, you can right-click on a field value and select "Enable Field Engine". For example, you can enable them on IP.ttl field
+![field-editor](https://cloud.githubusercontent.com/assets/2825175/20781437/3d077488-b7b5-11e6-8012-8001fffc1517.png)
 
-![enable-field-engine](https://cloud.githubusercontent.com/assets/891863/20344678/4292055c-ac26-11e6-9093-d63a8af7c205.png)
+List of supported instructions
+* STLVmFlowVar
+* STLVmWrFlowVar
+* STLVmWrMaskFlowVar
+* STLVmFixIpv4
+* STLVmTrimPktSize
+* STLVmTupleGen
+* STLVmFlowVarRepetableRandom
+* STLVmFixChecksumHw
 
-![disable-field-engine](https://cloud.githubusercontent.com/assets/891863/20344691/4ce6e59a-ac26-11e6-9695-a96d923205e8.png)
+Smart autocomplete for instruction parameters.Flow variable names:
 
-Once Field Engine instruction is added, you can see auto-generated read-only script. We're currently working on providing users with an ability to create custom instructions.
-![Field engine instructions](https://cloud.githubusercontent.com/assets/2825175/20266525/04ae3cde-aaa9-11e6-8d43-487296b7a0d7.png)
+![field-editor-autocomplete-var-name](https://cloud.githubusercontent.com/assets/2825175/20781524/1230c6fa-b7b6-11e6-9a5d-040eec112761.png)
 
-### Custom Field Engine python instructions
-not supported yet, under development
+Fields' offset names:
 
+![field-editor-autocomplete-offsets](https://cloud.githubusercontent.com/assets/2825175/20781569/6e4cc4de-b7b6-11e6-9ef3-d10b25f8855f.png)
+
+![field-editor-autocomplete-offsets-with-duplicate-IP](https://cloud.githubusercontent.com/assets/2825175/20781768/3395ac00-b7b8-11e6-90b3-e9287d4c5009.png)
+
+Interactive help for instructions:
+
+![field-editor-help](https://cloud.githubusercontent.com/assets/2825175/20781720/abf88a1a-b7b7-11e6-8dd1-93d64a179c69.png)
