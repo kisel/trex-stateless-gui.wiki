@@ -92,15 +92,23 @@ List of supported instructions
 * STLVmFlowVarRepetableRandom
 * STLVmFixChecksumHw
 
-Smart autocomplete for instruction parameters.Flow variable names:
+Smart autocomplete for instruction parameters. Flow variable names:
 
-![field-editor-autocomplete-var-name](https://cloud.githubusercontent.com/assets/2825175/20781524/1230c6fa-b7b6-11e6-9a5d-040eec112761.png)
+<img width="428" alt="field-editor-autocomplete-var_names" src="https://cloud.githubusercontent.com/assets/2825175/20897004/d62a2ea8-bb52-11e6-947e-850616ed11c0.png">
 
 Fields' offset names:
 
 ![field-editor-autocomplete-offsets](https://cloud.githubusercontent.com/assets/2825175/20781569/6e4cc4de-b7b6-11e6-9ef3-d10b25f8855f.png)
 
-![field-editor-autocomplete-offsets-with-duplicate-IP](https://cloud.githubusercontent.com/assets/2825175/20781768/3395ac00-b7b8-11e6-90b3-e9287d4c5009.png)
+Handle protocol duplication. Packet structure widget and offset autocompleter knows when packet contains duplicate protocols and suggest protocol indexes also.
+
+<img width="428" alt="field-editor-autocomplete-offsets-with-duplicate-IP" src="https://cloud.githubusercontent.com/assets/2825175/20897215/ee353b90-bb53-11e6-8ee5-d3cf3d03c2ad.png">
+
+Create predefined instructions template with initial parameter values:
+
+<img width="756" alt="screen shot 2016-12-06 at 1 43 33 am" src="https://cloud.githubusercontent.com/assets/2825175/20897635/b677b30c-bb55-11e6-994c-f418ad9f00fc.png">
+
+<img width="264" alt="screen shot 2016-12-06 at 1 45 26 am" src="https://cloud.githubusercontent.com/assets/2825175/20897636/b69ef016-bb55-11e6-8d7e-0e68c3c22311.png">
 
 Interactive help for instructions:
 
