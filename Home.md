@@ -1,3 +1,8 @@
+# Wiki moved to cisco-system-traffic-generator/trex-stateless-gui
+[Open Wiki at cisco-system-traffic-generator/trex-stateless-gui/wiki](https://github.com/cisco-system-traffic-generator/trex-stateless-gui/wiki)
+
+***
+
 ## Trex VM/Scapy server
 * Install VM using this [manual](https://trex-tgn.cisco.com/trex/doc/trex_vm_manual.html)
 * Configure VM:
